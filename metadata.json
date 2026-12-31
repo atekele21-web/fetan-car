@@ -1,0 +1,6 @@
+{
+  "name": "Fetan Car Equb",
+  "description": "Premium Ethiopian car equb customer mobile app for browsing available vehicle campaigns, reserving ticket numbers, completing direct Telebirr or bank payments, and tracking live draws.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
